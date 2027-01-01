@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 
 const BADGES = [
-  '4+ Years Experience', 'Dresden, Germany', 'Flutter Expert', 'Full-Stack Developer', 'AI Engineer', 'AI Consultant', 'SaaS Founder',
+  '5+ Years Experience', 'Dresden, Germany', 'Flutter Expert', 'Full-Stack Developer', 'AI Engineer', 'AI Consultant', 'SaaS Founder',
 ];
 
 const STACK = ['typescript', 'python', 'nextjs', 'react', 'nodejs', 'fastapi', 'langchain', 'rag', 'llms', 'flutter', 'dart', 'firebase', 'gcp', 'docker'];
@@ -40,7 +40,7 @@ const HeroSection = ({ id }: { id: string }) => {
 
   const cmd = useTypewriter('whoami', loaded, 55);
   const line1 = useTypewriter('Al Mamun — Software Engineer, Full Stack AI Engineer, Mobile Application Developer (Flutter)', cmd.done, 12);
-  const line2 = useTypewriter('Dresden, DE · 4+ yrs · building production software', line1.done, 12);
+  const line2 = useTypewriter('Dresden, DE · 5+ yrs · building production software', line1.done, 12);
   const line3 = useTypewriter(`const stack = [${STACK.map((s) => `'${s}'`).join(', ')}];`, line2.done, 10);
 
   useEffect(() => {

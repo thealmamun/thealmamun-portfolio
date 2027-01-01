@@ -36,7 +36,7 @@ const AboutSection = ({ id }: { id: string }) => {
           <div className={inView ? 'animate-fade-in-left delay-200' : 'opacity-0'}>
             <p className="text-lg text-text-secondary leading-relaxed mb-5">
               I&apos;m a <strong className="text-text-primary font-medium">Software Engineer, Full Stack AI Engineer, and Mobile Application Developer (Flutter)</strong> based
-              in <strong className="text-text-primary font-medium">Dresden, Germany</strong>, with 4+ years of experience
+              in <strong className="text-text-primary font-medium">Dresden, Germany</strong>, with 5+ years of experience
               delivering production-ready software for companies in Germany, UAE, and Bangladesh.
             </p>
             <p className="text-lg text-text-secondary leading-relaxed mb-8">
